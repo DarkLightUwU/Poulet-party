@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐔 Générateur d'Insultes MLG 🔥</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Compteur d'aura -->
+    <div class="aura-counter">
+        <div class="aura-label">🔥 AURA FARMING 🔥</div>
+        <div class="aura-score" id="auraScore">0</div>
+        <div class="aura-rank" id="auraRank">NOOB</div>
+        <div class="aura-progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>💀 INSULTE GENERATOR 💀</h1>
+        <p class="subtitle">🐔 ROAST LE POULET OBÈSE 🐔</p>
+        
+        <div class="chicken-container">
+            <div class="chicken">🍗</div>
+        </div>
+        
+        <div class="insult-box">
+            <p class="insult-text" id="insultText">Clique pour défoncer ce gros tas !</p>
+        </div>
+        
+        <button onclick="generateInsult()">
+            <span>ROAST 🔥</span>
+        </button>
+        
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-label">Total Insultes</div>
+                <div class="stat-value" id="totalInsults">0</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">Combo</div>
+                <div class="stat-value" id="comboCount">0x</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
